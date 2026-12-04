@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Task Board (Vague)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Team Task Board</h1>
+    </header>
+    <main>
+      <form id="task-form">
+        <input id="title-input" type="text" placeholder="Task title..." />
+        <input id="assignee-input" type="text" placeholder="Assignee..." />
+        <button type="submit">Add Task</button>
+      </form>
+      <section class="board">
+        <div class="column" data-status="todo">
+          <h2>To Do</h2>
+          <div class="list" id="col-todo"></div>
+        </div>
+        <div class="column" data-status="doing">
+          <h2>Doing</h2>
+          <div class="list" id="col-doing"></div>
+        </div>
+        <div class="column" data-status="done">
+          <h2>Done</h2>
+          <div class="list" id="col-done"></div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
